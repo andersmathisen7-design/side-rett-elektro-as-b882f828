@@ -7,7 +7,7 @@
 
 ## Tjenester
 
-- Elektrisk installasjon: Installasjonsarbeid på det elektriske anlegget, utført av elektrikere.
+- Elektrisk installasjon: Nytt, endret eller utvidet: arbeid på det elektriske anlegget i bygget.
 
 ## Om nettsiden
 
