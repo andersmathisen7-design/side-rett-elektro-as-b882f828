@@ -1,0 +1,14 @@
+# Rett Elektro AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Oslo
+- E-post: post@rettel.no
+- Telefon: 472 33 337
+
+## Tjenester
+
+- Elektrisk installasjon: Installasjonsarbeid på det elektriske anlegget, utført av elektrikere.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
